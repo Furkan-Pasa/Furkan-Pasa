@@ -17,7 +17,7 @@ building Pasha's Tools: hash, encode and crypto tools that run entirely in your 
 | Next | **Game dev** | More Unity experiments, coming soon |
 | Active | [Planla](https://planla.furkanpasa.com) | A static page that shows important dates on a single timeline |
 | Active | [Duyuru Bot](https://github.com/Furkan-Pasa/Duyuru-Bot) | University announcements, delivered on Telegram |
-| Active | [BSEU Portal](https://github.com/Furkan-Pasa/BSEU-Portal) | Student portal, on GitHub Pages |
+| Active | [BSEU Portal](https://furkan-pasa.github.io/BSEU-Portal/) | Student portal, on GitHub Pages |
 | Done | [Unity Game](https://github.com/Furkan-Pasa/Unity-Oyun-Programlama) | Final project for a game programming course |
 | Shelved | [Besin Denetle](https://github.com/Besin-Denetle-App/Besin-Denetle) | Food check mobile app (Expo) |
 
