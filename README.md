@@ -12,9 +12,9 @@ building Pasha's Tools: hash, encode and crypto tools that run entirely in your 
 
 | Status | Project | What it is |
 |---|---|---|
-| Building | [Pasha's Tools](https://tools.furkanpasa.com) | Browser-only hash, encode and crypto tools. Nothing leaves your device. |
 | Building | **Logger-Bot** | Discord bot that logs server events |
 | Next | **Game dev** | More Unity experiments, coming soon |
+| Active | [Pasha's Tools](https://tools.furkanpasa.com) | Browser-only hash, encode and crypto tools. Nothing leaves your device. |
 | Active | [Planla](https://planla.furkanpasa.com) | A static page that shows important dates on a single timeline |
 | Active | [Duyuru Bot](https://github.com/Furkan-Pasa/Duyuru-Bot) | University announcements, delivered on Telegram |
 | Active | [BSEU Portal](https://furkan-pasa.github.io/BSEU-Portal/) | Student portal, on GitHub Pages |
