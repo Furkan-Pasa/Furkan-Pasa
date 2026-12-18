@@ -13,6 +13,7 @@ building Pasha's Tools: hash, encode and crypto tools that run entirely in your 
 | Status | Project | What it is |
 |---|---|---|
 | Building | **Logger-Bot** | Discord bot that logs server events |
+| Building | [SyncTogether](https://synctogether.furkanpasa.com/) | Browser extension to watch videos in sync with friends. Chrome and Edge, in testing. |
 | Next | **Game dev** | More Unity experiments, coming soon |
 | Active | [Pasha's Tools](https://tools.furkanpasa.com) | Browser-only hash, encode and crypto tools. Nothing leaves your device. |
 | Active | [Planla](https://planla.furkanpasa.com) | A static page that shows important dates on a single timeline |
